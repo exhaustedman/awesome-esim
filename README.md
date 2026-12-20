@@ -102,6 +102,7 @@ Model Context Protocol servers that let AI assistants query eSIM providers.
 - [eSIM Sherpa](https://esimsherpa.com/) - Reviews and provider alternatives.
 - [eSIM Podium](https://www.esimpodium.com/) - Comparison of one-off eSIM data plans.
 - [Sim Compared](https://simcompared.com/) - Comparison of travel eSIM plans, carrier roaming passes and local SIMs by destination.
+- [myesimcompare](https://myesimcompare.com/) - Travel eSIM plan comparison by destination, in English, French, German and Japanese.
 
 ## Related lists
 
